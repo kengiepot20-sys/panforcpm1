@@ -8,127 +8,43 @@
     "users": {
         "BGCPM1": {
             "password": "123123",
-            "expiry": "2026-12-31",
+            "expiry": "31/12/2026",
             "device": "",
-            "sid": "CPM1"
-        },
-        "DaveFrancisB": {
-            "password": "Davebienes42022",
-            "expiry": "2026-06-26",
-            "device": "1777172374",
             "sid": "CPM1"
         },
         "Doofenshmirtz": {
             "password": "Doofenshmirtz11",
-            "expiry": "2026-12-25",
+            "expiry": "25/12/2026",
             "device": "1777084093",
-            "sid": "CPM1"
-        },
-        "Jerrymi": {
-            "password": "cpm123",
-            "expiry": "2026-07-06",
-            "device": "1780726972",
             "sid": "CPM1"
         },
         "JOINMYDISCORDCHANNEL": {
             "password": "https://discord.gg/U8fWxwes5",
-            "expiry": "2099-01-01",
+            "expiry": "Lifetime",
             "device": "",
             "sid": "CPM1"
         },
         "kinzi": {
             "password": "kobe",
-            "expiry": "2099-01-01",
+            "expiry": "Lifetime",
             "device": "1771033509",
-            "sid": "CPM1"
-        },
-        "KINZICPM": {
-            "password": "https://t.me/kinzicpmchannel",
-            "expiry": "2026-07-13",
-            "device": "",
-            "sid": "CPM1"
-        },
-        "kinzicpmchannel": {
-            "password": "https://t.me/kinzicpmchannel",
-            "expiry": "2026-04-20",
-            "device": "",
-            "sid": "CPM1"
-        },
-        "KinziTester": {
-            "password": "FreeScriptForEveryone",
-            "expiry": "2026-06-18",
-            "device": "",
-            "sid": "CPM1"
-        },
-        "mustibaba1.": {
-            "password": "mustibaba",
-            "expiry": "2026-06-05",
-            "device": "",
-            "sid": "CPM1"
-        },
-        "nexora": {
-            "password": "nexora123",
-            "expiry": "2026-05-13",
-            "device": "",
             "sid": "CPM1"
         },
         "ogy": {
             "password": "ogyaaaa",
-            "expiry": "2099-01-01",
+            "expiry": "Lifetime",
             "device": "1770248572",
-            "sid": "CPM1"
-        },
-        "RvsGarage": {
-            "password": "Gianis",
-            "expiry": "2026-07-04",
-            "device": "1771154178",
-            "sid": "CPM1"
-        },
-        "rvsrvs": {
-            "password": "rvsrvs1",
-            "expiry": "2026-07-21",
-            "device": "1782050983",
             "sid": "CPM1"
         },
         "Rvsxx": {
             "password": "Rvsxx21",
-            "expiry": "2099-01-01",
+            "expiry": "Lifetime",
             "device": "1771154178",
-            "sid": "CPM1"
-        },
-        "sadfghasdfg": {
-            "password": "asdfghjasdfgh",
-            "expiry": "2026-11-28",
-            "device": "sdfgh",
-            "sid": "asdfg"
-        },
-        "SAGE55": {
-            "password": "SAGE66@",
-            "expiry": "2026-08-04",
-            "device": "1777778789",
-            "sid": "CPM1"
-        },
-        "sainty": {
-            "password": "zenn",
-            "expiry": "2026-11-17",
-            "device": "1775283571",
-            "sid": "CPM1"
-        },
-        "test": {
-            "password": "test",
-            "expiry": "2026-05-13",
-            "device": "",
-            "sid": "CPM1"
-        },
-        "Wyn": {
-            "password": "CPMWyn!22",
-            "expiry": "2026-07-29",
-            "device": "1776079127",
             "sid": "CPM1"
         },
         "Yasuoo": {
             "password": "Cpm321",
-            "expiry": "2099-01-01",
+            "expiry": "Lifetime",
             "device": "1787364215",
             "sid": "CPM1"
         }
